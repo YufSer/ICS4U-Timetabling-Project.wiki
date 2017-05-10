@@ -1,3 +1,3 @@
-# High-Level Design (HLD)
+# High-Level Design
 
 
