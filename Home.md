@@ -9,15 +9,3 @@
 **Data:** The Application Data will be stored in a database, which will be SQLLite3. This way it will much easier to relate the different data between each other, for an easier creation of a timetable. There are no configuration data, the only data that use can change is the input, the further process should be automatic. The said data will flow through the components of the program. First the raw Excel data will be sent to be configured into a text file. The text file will then be sent to the next unit, which will structure it and configure into the database. Then the database is sent to the main unit, which will change the way the data is organized in the database, which will create the timetable. Then the already re-organized database is sent to the unit, which will reconfigure it in the text file, which is then sent to the last unit, which will create 2 excel files, one for teachers and one for students.
 
 ##  **Low-Level Design** 
-
-
-
-#  **High-Level Design**
-##  **Timetabling Software**
- 
-## Revision Number: 1.0
-## Last date of revision: 5/15/17
- 
- 
-
-
