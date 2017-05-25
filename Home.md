@@ -5,13 +5,13 @@ Dr. John M. Denison Secondary School
 
 ## **Change Record:**  
 Revision:  
-N/A  
+   
 Date:  
-N/A  
+    
 Author:  
-N/A  
+   
 Changes:  
-N/A  
+   
 
 ***
 ## **Contents:**  
@@ -60,7 +60,7 @@ _**SQL database**_, that will interact with both excel and python, to transfer d
 _**Microsoft Excel**_, a spreadsheet program from that will contain all data related to the timetabling project to be transfer through SQL to python.    
 _**Github**_, a web-based control repository application program, that will be used to manage all related information pertaining to this project.  
 ### 2.3. Restrictions  
-N/A  
+   
 ### 2.4. Assumptions  
 The main goal of this project is to create an efficient timetabling program that forms a timetable from students course choices. This assumes that we will be provided with the student course data that will cause no errors with the variety of 		course choices. Our final assumption is that we will build the timetabling program by the end of semester or leave something for other students to tackle.  
 
