@@ -8,14 +8,11 @@ Dr. John M. Denison Secondary School
 
 ***
 ## **Change Record**
-### **Revision**
-**1.** (Where is the revision?)
-### **Date**
-**1.** (Day of the revision) 
-### **Author**
-**1.** (Your username and real name)
-### **Changes**
-**1.** (What changes were made?)
+When a change is made to the wiki, include the revision version, the location of your revision, the date of the revision, your username and real name, and the changes that were made.
+**Version 1.1:** Introduction  
+Didn't change anything. This is just a template.  
+Revised by Rychlowsk8 (Brandon Rychlowski)   
+
 ## **Contents**  
 ### **1. Introduction**  
 1.1. Purpose of High Level Design Documentation?  
