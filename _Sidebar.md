@@ -1,1 +1,1 @@
-Intro
+[Home](https://github.com/YufSer/ICS4U-Timetabling-Project/wiki)
