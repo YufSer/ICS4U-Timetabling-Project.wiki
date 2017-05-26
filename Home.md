@@ -9,13 +9,13 @@ Dr. John M. Denison Secondary School
 ***
 ## **Change Record**
 ### **Revision**
-
+**1.** (Where is the revision?)
 ### **Date**
-
+**1.** (Day of the revision) 
 ### **Author**
-
+**1.** (Your username and real name)
 ### **Changes**
-
+**1.** (What changes were made?)
 ## **Contents**  
 ### **1. Introduction**  
 1.1. Purpose of High Level Design Documentation?  
