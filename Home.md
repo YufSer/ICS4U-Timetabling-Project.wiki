@@ -8,7 +8,7 @@ Dr. John M. Denison Secondary School
 
 ***
 ## **Change Record**
-When a change is made to the wiki, include the revision version, the location of your revision, the date of the revision, your username and real name, and the changes that were made.  
+When a change is made to the wiki, include the revision version, the location of your revision, the date of the revision, your username and real name, and the changes that were made. Also update the "last date of revision" above whenever you make a revision.    
   
 **Version 1.1:** Introduction  
 I didn't change anything. This is just a template.  
