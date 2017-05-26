@@ -8,11 +8,13 @@ Dr. John M. Denison Secondary School
 
 ***
 ## **Change Record**
-When a change is made to the wiki, include the revision version, the location of your revision, the date of the revision, your username and real name, and the changes that were made.
+When a change is made to the wiki, include the revision version, the location of your revision, the date of the revision, your username and real name, and the changes that were made.  
+  
 **Version 1.1:** Introduction  
-Didn't change anything. This is just a template.  
+I didn't change anything. This is just a template.  
 Revised by Rychlowsk8 (Brandon Rychlowski)   
 
+***
 ## **Contents**  
 ### **1. Introduction**  
 1.1. Purpose of High Level Design Documentation?  
