@@ -49,17 +49,18 @@
 - some sections for guidance counselling
 
 ### When is a section not run?  
-- Too few students
-- 
+- Too few students 
 
 ### How often do students get alternates?  
 - When there is a course collision with no work around
-- 
+- When a there is no more room for a course
+
 ### How are spares handled?  
+- Act as a time slot with no course
 
 ### When/how often does a student get an incomplete timetable?  
 - Higher the grade, the higher the chance of course collisions
 - Typically moves to alternates if there is a course collision
 
 ### Tools used  
-Trillium
+- Trillium
