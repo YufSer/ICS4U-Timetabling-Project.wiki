@@ -29,6 +29,7 @@
 
 ### What must be taken into account? (Constraints)  
 - Can not go over cap in a course (no more than 2 over the cap if the course is required)  
+- Single-section courses impacting other courses (due to great number of single-section courses)
 
 ### Unique Specific Constraints  
 - Tech courses, limited rooms, many specializations
@@ -37,18 +38,23 @@
 - Academic courses cap at 29 students
 - 1P, 2P courses cap at 22 students
 - TJ courses cap at 28 students
+- No minimum course cap, unless the course can't run because of a small amount of students
 
 ### Format of data  
 - Data side by side (easier to add up)
 - Room numbers assigned to courses (preferably)
 
 ### How many sections are run?  
+- 18 sections for administrators
+- some sections for guidance counselling
 
 ### When is a section not run?  
+- Too few students
 - 
 
 ### How often do students get alternates?  
-
+- When there is a course collision with no work around
+- 
 ### How are spares handled?  
 
 ### When/how often does a student get an incomplete timetable?  
