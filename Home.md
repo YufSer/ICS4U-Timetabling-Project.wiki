@@ -1,5 +1,7 @@
 # ICSU4-01 Timetabling Project Wiki
-This wiki contains additional information related to this project's development. Coding-related information and documentation pertaining to this project are are in the coding section of the repository.     
+This wiki contains additional information related to this project's development. Coding-related information and documentation pertaining to this project are are in the coding section of the repository. 
+    
+![](https://68.media.tumblr.com/2f7cb03fc4d04b69a86e3e1b6ad84439/tumblr_ns0srshWYm1u9hg3jo2_500.jpg)
 
 Revision Number: 1.0  
 Last date of revision: N/A  
