@@ -1,4 +1,4 @@
-(For low level design)
+(For low level design)  
 Chromosome format  
 Format sample data  
 Create and decode chromosome  
