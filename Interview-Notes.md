@@ -1,10 +1,14 @@
 ### Overall Outline  
-
+- Student names are not important  
+- Prioritize courses that are picked the most  
+- Done by grade  
+ 
 ### What is automated?  
 
 ### What is manual?  
 
 ### What must be taken into account? (Constraints)  
+- Can not go over cap in a course (no more than 2 over the cap if the course is required)  
 
 ### Unique Specific Constraints  
 
