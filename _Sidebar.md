@@ -14,3 +14,4 @@
 
 [Outline](https://github.com/YufSer/ICS4U-Timetabling-Project/wiki/Outline)  
 
+[Object Oriented Design](https://github.com/YufSer/ICS4U-Timetabling-Project/wiki/Object-Oriented-Design)  
