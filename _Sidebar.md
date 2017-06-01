@@ -12,5 +12,5 @@
 
 [Design Details](https://github.com/YufSer/ICS4U-Timetabling-Project/wiki/Design-Details)   
 
-
+![Outline](https://github.com/YufSer/ICS4U-Timetabling-Project/wiki/Outline)  
 
