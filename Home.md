@@ -20,9 +20,14 @@ Dr. John M. Denison Secondary School
 2.2. Tools Used  
 2.3. Restrictions  
 2.4. Assumptions    
+
 ### **3. Design Details**  
 3.1. Design Features  
 3.2. Application Architecture  
 3.3. Standards   
 3.4. Database Design  
 3.5. Files  
+### **4. Classes**  
+4.1. Object Oriented Design  
+4.2. Variables  
+4.3. External/Internal Interface
