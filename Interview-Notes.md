@@ -48,7 +48,6 @@
 - 18 sections for administrators
 - some sections for guidance counselling
 
-![](http://www.nesterenkosoftware.com/Pics/MasterScheduleReport_2017Feb20.jpg)
 ### When is a section not run?  
 - Too few students 
 
@@ -65,3 +64,8 @@
 
 ### Tools used  
 - Trillium
+
+### Sample Timetables
+![](http://www.nesterenkosoftware.com/Pics/MasterScheduleReport_2017Feb20.jpg)
+Use this link to see another timetable example
+http://www.nesterenkosoftware.com/CourseRequestVerificationAssistant/SampleReports/CourseRequestMatrixReport.pdf
