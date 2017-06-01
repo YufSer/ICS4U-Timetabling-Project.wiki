@@ -48,6 +48,7 @@
 - 18 sections for administrators
 - some sections for guidance counselling
 
+![](http://www.nesterenkosoftware.com/Pics/MasterScheduleReport_2017Feb20.jpg)
 ### When is a section not run?  
 - Too few students 
 
