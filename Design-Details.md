@@ -11,4 +11,7 @@ Quality – by keeping the interface simple and direct, quality should be kept.
 ### 3.4. Database Design  
 
 ### 3.5. Files  
-
+_**PY**_ - **Python**, script file format used by Python.  
+_**DB**_ - **SQLite3**, database file.  
+_**XLSX**_ - **Microsoft Excel**, saves data in a table structured format.  
+_**CSV**_ - **Comma Separated Values**, saves data in a table structured format, does not save cells.
