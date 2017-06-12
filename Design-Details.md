@@ -9,7 +9,7 @@ Inputs – Entered through excel file and stored in database.
 Security – Typically administrators using the program.   
 Quality – by keeping the interface simple and direct, quality should be kept.   
 ### 3.4. Database Design  
-![](https://www.canva.com/design/DACYOgFBFpk/Yfa0EnJcc9HZAi5dXivQDw/view?utm_content=DACYOgFBFpk&utm_campaign=designshare&utm_medium=link&utm_source=sharebutton)
+![](http://i.imgur.com/bwI8MBr.png)
 ### 3.5. Files  
 _**PY**_ - **Python**, script file format used by Python.  
 _**DB**_ - **SQLite3**, database file.  
