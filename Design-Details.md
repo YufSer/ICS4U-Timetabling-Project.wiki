@@ -2,14 +2,14 @@
 ### 3.1. Design Features  
 The  main design features include four major parts: the architecture, the database, the interface, and automation.  
 ### 3.2. Application Architecture  
-
+![rekt](http://i.imgur.com/MHTwb5E.png)
 ### 3.3. Standards  
 Database - Inputs that start the program.  
 Inputs – Entered through excel file and stored in database.  
 Security – Typically administrators using the program.   
 Quality – by keeping the interface simple and direct, quality should be kept.   
 ### 3.4. Database Design  
-![](http://i.imgur.com/MHTwb5E.png)
+\
 ### 3.5. Files  
 _**PY**_ - **Python**, script file format used by Python.  
 _**DB**_ - **SQLite3**, database file.  
