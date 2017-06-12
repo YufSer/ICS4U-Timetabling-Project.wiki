@@ -1,6 +1,6 @@
 ## **3. Design Details**
 ### 3.1. Design Features  
-The  main design features include four major parts: the architecture, the database, the interface, and automation.  
+The  main design features include five major parts: the input, the database, the main program, the interface, and the user. The input is the course choices from the students in csv/xlsx format, the database is all the course data in a .db file,
 ### 3.2. Application Architecture  
 ![](http://i.imgur.com/MHTwb5E.png)
 ### 3.3. Standards  
