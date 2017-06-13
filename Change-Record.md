@@ -5,5 +5,5 @@ Added low level design, moved design details over to low level design.
 Revised by Rychlowsk8 (Brandon Rychlowski) on 05/26/17 
 
 **Version 1.2:** Design Details
-Created and added images to outline application architecture and database design.
+Created and added images to outline application architecture and database design.  
 Revised by Rychlowsk8 (Brandon Rychlowski) on 06/13/17
