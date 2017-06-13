@@ -1,6 +1,6 @@
 ## **3. Design Details**
 ### 3.1. Design Features  
-The  main design features include five major parts: the input, the database, the main program, the interface, and the user. The input is the course choices from the students in csv/xlsx format, the database is all the course data in a .db file,
+The  main design features include five major parts: the input, the database, the main program, the interface, and the user. The input is the course choices from the students in csv/xlsx format, the database is all the course data stored in a .db file, the data from the database is then processed through the Python timetabling program, the data outputted is visualized, and the user can use or modify the timetable.
 ### 3.2. Application Architecture  
 ![](http://i.imgur.com/MHTwb5E.png)
 ### 3.3. Standards  
