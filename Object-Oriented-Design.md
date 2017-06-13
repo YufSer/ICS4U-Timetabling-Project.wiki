@@ -11,7 +11,7 @@ _**Chromosome**_
 
 _**Population**_  
 **update_fitness:** See above.  
-**choose_chromosome:** Selects a chromosome if it is greater than a random threshold.  
+**choose_chromosome:** Selects a chromosome if it is greater than a random threshold from 0.0 to 1.0.  
 **get_elites:** Selects the best chromosomes based on fitness score.  
 **run_generation:** Mutates and crossover elite chromosomes and keeps them for the next generation.  
 ### 5.2. Variables  
