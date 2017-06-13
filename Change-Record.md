@@ -15,3 +15,7 @@ Revised by Rychlowsk8 (Brandon Rychlowski) on 05/30/17
 **Version 1.4:** Design Details  
 Created and added images to outline application architecture and database design.  
 Revised by Rychlowsk8 (Brandon Rychlowski) on 06/13/17  
+
+**Version 1.5:** Object Oriented Design  
+Added and replaced categories, added links and imagery.  
+Revised by Rychlowsk8 (Brandon Rychlowski) on 06/13/17   
