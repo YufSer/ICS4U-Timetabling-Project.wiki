@@ -15,5 +15,11 @@ _**Population**_
 **get_elites:** Selects the best chromosomes based on fitness score.  
 **run_generation:** Mutates and crossover elite chromosomes and keeps them for the next generation.  
 ### 5.2. Variables  
+**CROSSOVER_CHANCE:** Determines chance of a crossover when a generation is run.  
+**MUTATION CHANCE:** Determines chance of a mutation when a generation is run.  
+**SWAP_CHANCE:** Determines chance of a swap when a generation is run.  
+**POPULATION_SIZE:** Determines size of list for the chromosomes.  
+**NUM_ELITES:** Determines the total number of elite chromosomes.  
+**NUM_COPIES:** Determines the total number of copied chromosomes.  
 
 ### 5.3. External/Internal Interface  
