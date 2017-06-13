@@ -4,6 +4,14 @@ When a change is made to the wiki, include the revision version, the location of
 Added low level design, moved design details over to low level design.   
 Revised by Rychlowsk8 (Brandon Rychlowski) on 05/26/17 
 
-**Version 1.2:** Design Details  
+**Version 1.2: Overall  
+Overhauled entire wiki to a more organized format utilizing a sidebar for page navigation.  
+Revised by Rychlowsk8 (Brandon Rychlowski) on 05/29/17  
+
+**Version 1.3: Outline  
+Using notes from the interview to document the goals we must reach.  
+Revised by Rychlowsk8 (Brandon Rychlowski) on 05/30/17  
+
+**Version 1.4:** Design Details  
 Created and added images to outline application architecture and database design.  
-Revised by Rychlowsk8 (Brandon Rychlowski) on 06/13/17
+Revised by Rychlowsk8 (Brandon Rychlowski) on 06/13/17  
