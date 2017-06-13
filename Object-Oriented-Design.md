@@ -1,5 +1,6 @@
 ## **5. Object Oriented Design**
 ### 5.1. Classes  
+See Technical Terms in Introduction for definitions.  
 _**Chromosome**_  
 **decode:** Returns a list of integers from 0-7, representing the timeslots of each section.  
 **update_fitness:** Updates the total fitness score based on the fitness score of the chromosomes.  
