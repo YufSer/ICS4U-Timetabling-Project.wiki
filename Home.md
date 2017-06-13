@@ -1,8 +1,8 @@
 # ICS4-01 Timetabling Project Wiki
 This wiki contains additional information related to this project's development. Coding-related information and documentation pertaining to this project are are in the coding section of the repository. 
 
-Revision Number: 1.1  
-Last date of revision: 05/26/17 
+Revision Number: 1.4   
+Last date of revision: 06/13/17 
 
 Dr. John M. Denison Secondary School   
 
