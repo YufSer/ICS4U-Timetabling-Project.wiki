@@ -12,14 +12,11 @@ Revised by Rychlowsk8 (Brandon Rychlowski) on 05/29/17
 Using notes from the interview to document the goals we must reach.  
 Revised by Rychlowsk8 (Brandon Rychlowski) on 05/30/17  
 
-**Version 1.4:** Design Details  
+**Version 1.4:** Design Details & Object Oriented Design
 Created and added images to outline application architecture and database design.  
-Revised by Rychlowsk8 (Brandon Rychlowski) on 06/13/17  
-
-**Version 1.5:** Object Oriented Design  
 Added and replaced categories, added links and imagery.  
 Revised by Rychlowsk8 (Brandon Rychlowski) on 06/13/17   
 
-**Version 1.6:** General Description  
+**Version 1.5:** General Description  
 Removed restrictions.  
 Revised by Rychlowsk8 (Brandon Rychlowski) on 06/14/17  
