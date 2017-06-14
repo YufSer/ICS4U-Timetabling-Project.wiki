@@ -23,4 +23,4 @@ _**Population**_
 **NUM_COPIES:** Determines the total number of copied chromosomes.  
 
 ### 5.3. Visualization
-Adding images of the sheets given to us.
+![](http://www.nesterenkosoftware.com/Pics/MasterScheduleReport_2017Feb20.jpg)
