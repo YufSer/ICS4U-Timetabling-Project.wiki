@@ -22,4 +22,5 @@ _**Population**_
 **NUM_ELITES:** Determines the total number of elite chromosomes.  
 **NUM_COPIES:** Determines the total number of copied chromosomes.  
 
-### 5.3. External/Internal Interface  
+### 5.3. Visualization
+Adding images of the sheets given to us.
