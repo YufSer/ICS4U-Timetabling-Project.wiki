@@ -20,3 +20,7 @@ Revised by Rychlowsk8 (Brandon Rychlowski) on 06/13/17
 **Version 1.5:** General Description  
 Removed restrictions.  
 Revised by Rychlowsk8 (Brandon Rychlowski) on 06/14/17  
+
+**Version 1.6:** General Description  
+Fixed home page title.  
+Revised by YufSer (Suvann Kim) on 07/14/17  
