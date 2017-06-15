@@ -1,4 +1,4 @@
-# ICS4-01 Timetabling Project Wiki
+# ICS4U-01 Timetabling Project Wiki
 This wiki contains additional information related to this project's development. Coding-related information and documentation pertaining to this project are are in the coding section of the repository. 
 
 Revision Number: 1.5     
