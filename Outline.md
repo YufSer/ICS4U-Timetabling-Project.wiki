@@ -16,8 +16,8 @@
 - Courses are capped based on subject, the classroom room cap, and the board's decision.
 ### 4.4. Constraints  
 - Classes like physical education and drama need to be in preferred time slot.
-- Can not over the cap in a course unless it is a required course.
-- Can not exceed cap by over 2 in required courses.
+- Cannot over the cap in a course unless it is a required course.
+- Cannot exceed cap by over 2 in required courses.
 - Single-section courses impacting other courses due to great number of single-section courses.
 - Tech courses pose a problem due to limited rooms and many specializations.
 - Drama should preferably be in the last period of a semester.
